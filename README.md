@@ -39,10 +39,10 @@ The project uses the following SQL concepts:
 - **Data quality:** The analysis identified missing values in several columns, including optional customer details, billing information, employee reporting relationships, and track composers.
 
 ### Additional Findings
-- Most popular genres in the USA: [Add your top results]
-- Highest revenue-generating artists: [Add your top results]
-- Top-performing countries: [Add your top results]
-- Sales performance by support representative: [Add your observations]
+- Most popular genres in the USA: Rock
+- Highest revenue-generating artists: Iron Maiden
+- Top-performing countries: USA
+- Sales performance by support representative: Jane
 
 ## Business Recommendations
 - Consider prioritizing music genres with stronger sales performance in the USA when evaluating new album acquisitions.
